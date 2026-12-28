@@ -1,5 +1,7 @@
 # SQL Analytics — E-commerce Database
 
+[Deutsche Version](README.de.md)
+
 ## About the Project
 End-to-end SQL analytics project on a custom-built e-commerce database. Covers schema design, database creation, data insertion, and 15 business analytics queries ranging from basic aggregations to advanced window functions.
 
