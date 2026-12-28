@@ -1,6 +1,6 @@
 # SQL-Analyse: E-Commerce-Datenbank
 
-[English](README.md) | **Deutsch**
+[English Version](README.md)
 
 ## Über das Projekt
 SQL-Analyseprojekt von Anfang bis Ende auf einer selbst entworfenen E-Commerce-Datenbank: Schemadesign, Aufbau der Datenbank, Einfügen der Daten und 15 Geschäftsabfragen von einfachen Aggregationen bis zu Window Functions.
